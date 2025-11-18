@@ -1,10 +1,10 @@
-package com.ydrah.book;
+package com.ydrah.sec;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class BookNetworkApiApplicationTests {
+class AuthApiApplicationTests {
 
 	@Test
 	void contextLoads() {
