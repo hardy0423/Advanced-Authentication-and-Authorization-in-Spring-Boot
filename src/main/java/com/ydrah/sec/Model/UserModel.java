@@ -26,6 +26,8 @@ public class UserModel implements UserDetails {
     private String email;
     private String password;
 
+    private  String phone;
+
     @ManyToOne
     @JoinColumn(name="role_id", nullable=false)
     @JsonIgnore
